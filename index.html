@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechLoop | Tech That Moves With You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Announcement bar -->
+    <div class="announcement">
+        ⚡ TECH THAT MOVES WITH YOU — EXTRA 10% OFF YOUR FIRST ORDER!
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">Tech<span>Loop.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#deals">Deals</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">☾</button>
+            <button id="cartButton" class="icon-btn" aria-label="Shopping cart">
+                🛒 <span id="cartCount">0</span>
+            </button>
+            <button class="menu-btn" id="menuButton" aria-label="Open menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">THE FUTURE IS HERE ✦</span>
+                <h1>Upgrade your<br>everyday <span>tech.</span></h1>
+                <p>
+                    Discover gadgets that look good, work smarter
+                    and make every day a little more exciting.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn primary-btn">Explore Collection ↗</a>
+                    <a href="#deals" class="btn secondary-btn">View Offers</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>50+</strong><small>Cool gadgets</small></div>
+                    <div><strong>4.8/5</strong><small>Customer rating</small></div>
+                    <div><strong>100%</strong><small>Good vibes</small></div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1000"
+                    alt="Modern electronic gadgets"
+                >
+                <div class="floating-tag">NEW DROP ✨</div>
+                <div class="floating-card">
+                    <span>Trending now</span>
+                    <strong>Tech essentials</strong>
+                    <small>Made for your lifestyle.</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category strip -->
+        <section class="categories">
+            <a href="#products" class="category">🎧 Audio</a>
+            <a href="#products" class="category">⌚ Wearables</a>
+            <a href="#products" class="category">📱 Accessories</a>
+            <a href="#products" class="category">💻 Electronics</a>
+            <a href="#products" class="category">🎮 Gaming</a>
+        </section>
+
+        <!-- Promotional banner -->
+        <section class="promo" id="deals">
+            <div>
+                <span class="eyebrow">LIMITED TIME OFFER</span>
+                <h2>Your next favourite gadget<br>is waiting for you.</h2>
+                <p>Get up to 40% off selected tech essentials.</p>
+                <a href="#products" class="btn dark-btn">Shop the deals ↗</a>
+            </div>
+            <div class="promo-decoration">40<span>%</span></div>
+        </section>
+
+        <!-- Products -->
+        <section class="products-section" id="products">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THE GOOD STUFF</span>
+                    <h2>Find your next <span>obsession.</span></h2>
+                    <p>Handpicked tech for your everyday lifestyle.</p>
+                </div>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All products</button>
+                <button class="filter-btn" data-filter="audio">Audio</button>
+                <button class="filter-btn" data-filter="wearables">Wearables</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+                <button class="filter-btn" data-filter="gaming">Gaming</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <article class="product-card" data-category="audio">
+                    <div class="product-image">
+                        <span class="product-badge">BESTSELLER</span>
+                        <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700" alt="Wireless headphones">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">AUDIO</span>
+                        <h3>Pulse Wireless Headphones</h3>
+                        <p>Immersive sound with a comfortable fit and long-lasting battery.</p>
+                        <div class="product-bottom">
+                            <div><strong>₹2,499</strong><del>₹3,999</del></div>
+                            <button class="add-cart" data-name="Pulse Wireless Headphones" data-price="2499">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="wearables">
+                    <div class="product-image">
+                        <span class="product-badge">TRENDING</span>
+                        <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700" alt="Smart watch">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">WEARABLES</span>
+                        <h3>Vibe Smart Watch</h3>
+                        <p>Stay connected and track your everyday activity in style.</p>
+                        <div class="product-bottom">
+                            <div><strong>₹3,299</strong><del>₹4,499</del></div>
+                            <button class="add-cart" data-name="Vibe Smart Watch" data-price="3299">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <span class="product-badge">NEW</span>
+                        <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                        <img src="https://images.unsplash.com/photo-1609592806596-b43bada3f6c5?w=700" alt="Portable speaker">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORIES</span>
+                        <h3>Mini Boom Speaker</h3>
+                        <p>Compact design, powerful sound and music wherever you go.</p>
+                        <div class="product-bottom">
+                            <div><strong>₹1,499</strong><del>₹2,199</del></div>
+                            <button class="add-cart" data-name="Mini Boom Speaker" data-price="1499">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="gaming">
+                    <div class="product-image">
+                        <span class="product-badge">HOT PICK</span>
+                        <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=700" alt="Gaming controller">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">GAMING</span>
+                        <h3>GameX Controller</h3>
+                        <p>Take your gaming experience up a level with precise controls.</p>
+                        <div class="product-bottom">
+                            <div><strong>₹1,899</strong><del>₹2,599</del></div>
+                            <button class="add-cart" data-name="GameX Controller" data-price="1899">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="audio">
+                    <div class="product-image">
+                        <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                        <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=700" alt="Wireless earbuds">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">AUDIO</span>
+                        <h3>AirBeat Earbuds</h3>
+                        <p>Enjoy clear audio and a lightweight design for everyday use.</p>
+                        <div class="product-bottom">
+                            <div><strong>₹1,799</strong><del>₹2,499</del></div>
+                            <button class="add-cart" data-name="AirBeat Earbuds" data-price="1799">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <span class="product-badge">POPULAR</span>
+                        <button class="wishlist" aria-label="Add to wishlist">♡</button>
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=700" alt="Tech headphones accessory">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORIES</span>
+                        <h3>Studio Sound Set</h3>
+                        <p>A stylish everyday audio companion for work and entertainment.</p>
+                        <div class="product-bottom">
+                            <div><strong>₹2,199</strong><del>₹2,999</del></div>
+                            <button class="add-cart" data-name="Studio Sound Set" data-price="2199">+ Add</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Video promotion -->
+        <section class="video-section">
+            <div class="video-text">
+                <span class="eyebrow">MORE THAN JUST GADGETS</span>
+                <h2>Make every moment<br><span>smarter.</span></h2>
+                <p>From your playlist to your productivity, find the tech that fits your world.</p>
+                <a href="#products" class="btn primary-btn">Discover TechLoop ↗</a>
+            </div>
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000">
+                <source src="https://videos.pexels.com/video-files/3130284/3130284-hd_1920_1080_30fps.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <!-- Why choose us -->
+        <section class="features" id="about">
+            <div class="section-heading centered">
+                <span class="eyebrow">THE TECHLOOP PROMISE</span>
+                <h2>Shopping made <span>easy.</span></h2>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div>🚚</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get your favourite gadgets delivered to your doorstep.</p>
+                </div>
+                <div class="feature-card">
+                    <div>🔒</div>
+                    <h3>Secure Shopping</h3>
+                    <p>A simple and secure shopping experience from start to finish.</p>
+                </div>
+                <div class="feature-card">
+                    <div>💚</div>
+                    <h3>Customer First</h3>
+                    <p>We believe good technology deserves good customer support.</p>
+                </div>
+                <div class="feature-card">
+                    <div>✨</div>
+                    <h3>Curated Products</h3>
+                    <p>Explore a collection selected for modern everyday needs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews-section" id="reviews">
+            <div class="section-heading centered">
+                <span class="eyebrow">REAL PEOPLE, REAL REVIEWS</span>
+                <h2>Don't just take <span>our word.</span></h2>
+            </div>
+
+            <div class="review-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The headphones look amazing and the sound quality is great. Definitely worth checking out!"</p>
+                    <div class="review-person">
+                        <div class="avatar">A</div>
+                        <div><strong>Aarav M.</strong><small>Verified customer</small></div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Loved the clean website and the product collection. The shopping experience was super easy."</p>
+                    <div class="review-person">
+                        <div class="avatar">S</div>
+                        <div><strong>Simran K.</strong><small>Verified customer</small></div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Found exactly the kind of gadgets I was looking for. Love the modern vibe!"</p>
+                    <div class="review-person">
+                        <div class="avatar">R</div>
+                        <div><strong>Rohan P.</strong><small>Verified customer</small></div>
+                    </div>
+                </div>
+            </div>
+            <p class="demo-note">Note: These are sample testimonials for the project demo.</p>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <span class="eyebrow">STAY IN THE LOOP</span>
+            <h2>Good tech. Good updates.</h2>
+            <p>Subscribe for new drops, offers and all things TechLoop.</p>
+            <form id="newsletterForm">
+                <input type="email" id="emailInput" placeholder="Enter your email address" required>
+                <button type="submit" class="btn dark-btn">Subscribe ↗</button>
+            </form>
+            <p id="newsletterMessage" class="newsletter-message"></p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#" class="logo">Tech<span>Loop.</span></a>
+                <p>Technology that fits your lifestyle. Discover, explore and upgrade.</p>
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#deals">Offers</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <div>
+                <h4>Customer Care</h4>
+                <a href="#about">About Us</a>
+                <a href="mailto:support@techloop.example">Contact Us</a>
+                <a href="#legal">Shipping Policy</a>
+                <a href="#legal">Return Policy</a>
+            </div>
+
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Instagram ↗</a>
+                <a href="#">Pinterest ↗</a>
+                <a href="#">YouTube ↗</a>
+            </div>
+        </div>
+
+        <div class="legal" id="legal">
+            <p>
+                <strong>Legal information:</strong> TechLoop is a student demonstration project.
+                Product listings, prices, offers, reviews and policies are illustrative.
+                No real orders or payments are processed.
+            </p>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechLoop. All rights reserved.</p>
+            <p>Made with 💚 for the love of technology.</p>
+        </div>
+    </footer>
+
+    <!-- Cart popup -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Your Cart 🛒</h2>
+                <button id="closeCart" class="icon-btn" aria-label="Close cart">✕</button>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Your cart is looking empty.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total</strong>
+                    <strong id="cartTotal">₹0</strong>
+                </div>
+                <button id="checkoutButton" class="btn primary-btn checkout-btn">Proceed to checkout</button>
+                <small>Demo only — checkout is not connected to a payment service.</small>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
